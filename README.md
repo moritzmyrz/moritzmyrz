@@ -1,10 +1,10 @@
 ♟️ Random Lichess Puzzle
 
-<img src="https://lichess1.org/export/fen.gif?fen=1rb3k1%2Fp1q3p1%2F1p1bprP1%2F2p4Q%2F3Pp3%2F2P5%2FPP3PP1%2FR3R1K1%20w%20-%20-%201%2019&color=white" alt="Lichess puzzle board" width="360" />
+<img src="https://lichess1.org/export/fen.gif?fen=r1bq1rk1%2Fpp3ppp%2F2n5%2F1Bbp4%2F8%2F4PN2%2FPPQ2PPP%2FR1B1K2R%20b%20KQ%20-%203%2010&color=black" alt="Lichess puzzle board" width="360" />
 
-It is `White to move` in puzzle [jwTT4](https://lichess.org/training/jwTT4), rated `1374`.
-The game is `gnbneko (1940)` vs `Nloken (2001)` at `10+5` time control,
-with themes `middlegame, crushing, kingsideAttack, interference, deflection, veryLong`. You can [view the full game](https://lichess.org/YxbPK76R),
-and the first solution move is `h5h7`.
+It is `Black to move` in puzzle [LaP2U](https://lichess.org/training/LaP2U), rated `1537`.
+The game is `alyam (1771)` vs `Typist31 (1753)` at `15+15` time control,
+with themes `short, crushing, fork, opening`. You can [view the full game](https://lichess.org/L8Z54ODi),
+and the first solution move is `d8a5`.
 
 Puzzle requested from [Lichess API](https://lichess.org/api#tag/Puzzles/operation/apiPuzzleNext)
