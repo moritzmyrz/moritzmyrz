@@ -1,10 +1,10 @@
 ♟️ Random Lichess Puzzle
 
-<img src="https://lichess1.org/export/fen.gif?fen=2qk4%2F1Q4p1%2Fp2p1p2%2F1p1B1n2%2F2p5%2FP1P5%2F1P3P1P%2F7K%20w%20-%20-%2014%2044&color=white" alt="Lichess puzzle board" width="360" />
+<img src="https://lichess1.org/export/fen.gif?fen=R7%2F3k1pp1%2Fp2q4%2F1p2p1b1%2F2b3P1%2FQ4P2%2F1PP5%2F1K6%20w%20-%20-%203%2029&color=white" alt="Lichess puzzle board" width="360" />
 
-It is `White to move` in puzzle [uFQ8J](https://lichess.org/training/uFQ8J), rated `1464`.
-The game is `Arahalchess (1569)` vs `CH346 (1717)` at `15+0` time control,
-with themes `exposedKing, endgame, crushing, attraction, fork, long`. You can [view the full game](https://lichess.org/xq5kWcDi),
-and the first solution move is `b7c8`.
+It is `White to move` in puzzle [gb4xR](https://lichess.org/training/gb4xR), rated `1610`.
+The game is `fresh_chess (1688)` vs `RyszardR (1782)` at `15+15` time control,
+with themes `endgame, short, crushing, pin`. You can [view the full game](https://lichess.org/cUPXtByr),
+and the first solution move is `a8a7`.
 
 Puzzle requested from [Lichess API](https://lichess.org/api#tag/Puzzles/operation/apiPuzzleNext)
