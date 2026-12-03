@@ -1,10 +1,10 @@
 ♟️ Random Lichess Puzzle
 
-<img src="https://lichess1.org/export/fen.gif?fen=R7%2F3k1pp1%2Fp2q4%2F1p2p1b1%2F2b3P1%2FQ4P2%2F1PP5%2F1K6%20w%20-%20-%203%2029&color=white" alt="Lichess puzzle board" width="360" />
+<img src="https://lichess1.org/export/fen.gif?fen=1r4k1%2F4ppbp%2F1qpp2p1%2F2n5%2F1PQ1P3%2F4B3%2F5PPP%2FRR4K1%20b%20-%20-%200%2021&color=black" alt="Lichess puzzle board" width="360" />
 
-It is `White to move` in puzzle [gb4xR](https://lichess.org/training/gb4xR), rated `1610`.
-The game is `fresh_chess (1688)` vs `RyszardR (1782)` at `15+15` time control,
-with themes `endgame, short, crushing, pin`. You can [view the full game](https://lichess.org/cUPXtByr),
-and the first solution move is `a8a7`.
+It is `Black to move` in puzzle [guFTq](https://lichess.org/training/guFTq), rated `1332`.
+The game is `froyzen (2080)` vs `pavan2000 (2137)` at `3+0` time control,
+with themes `advantage, long, middlegame`. You can [view the full game](https://lichess.org/I18Ij1Rs),
+and the first solution move is `g7a1`.
 
 Puzzle requested from [Lichess API](https://lichess.org/api#tag/Puzzles/operation/apiPuzzleNext)
