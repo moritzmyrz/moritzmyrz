@@ -1,10 +1,10 @@
 ♟️ Random Lichess Puzzle
 
-<img src="https://lichess1.org/export/fen.gif?fen=5r2%2F4qr1k%2F1p4Rp%2F1Pp1b2P%2F2Pp4%2F2nP1p1B%2F6Q1%2F6RK%20w%20-%20-%200%2040&color=white" alt="Lichess puzzle board" width="360" />
+<img src="https://lichess1.org/export/fen.gif?fen=rn2k2r%2F2p1nppp%2Fpp3q2%2F4p3%2FP1B5%2F1Q1RP3%2F3PNPPP%2F4K2R%20w%20Kkq%20-%202%2014&color=white" alt="Lichess puzzle board" width="360" />
 
-It is `White to move` in puzzle [DV2gO](https://lichess.org/training/DV2gO), rated `1465`.
-The game is `snayperchess (2629)` vs `Protagonist98 (2713)` at `3+0` time control,
-with themes `mateIn2, short, attraction, sacrifice, master, middlegame`. You can [view the full game](https://lichess.org/eM0xqgIP),
-and the first solution move is `g6h6`.
+It is `White to move` in puzzle [DQ3MG](https://lichess.org/training/DQ3MG), rated `1546`.
+The game is `beltaief_Omar10 (1639)` vs `Chavula (1735)` at `10+0` time control,
+with themes `deflection, middlegame, crushing, long, sacrifice, attackingF2F7`. You can [view the full game](https://lichess.org/IcRHfSSj),
+and the first solution move is `c4f7`.
 
 Puzzle requested from [Lichess API](https://lichess.org/api#tag/Puzzles/operation/apiPuzzleNext)
