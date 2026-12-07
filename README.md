@@ -1,10 +1,10 @@
 ♟️ Random Lichess Puzzle
 
-<img src="https://lichess1.org/export/fen.gif?fen=r7%2F8%2F2p1k2p%2F2B1P1p1%2F1n3p2%2F5P2%2FPP4PP%2F1K2R3%20b%20-%20-%203%2027&color=black" alt="Lichess puzzle board" width="360" />
+<img src="https://lichess1.org/export/fen.gif?fen=5r2%2F4qr1k%2F1p4Rp%2F1Pp1b2P%2F2Pp4%2F2nP1p1B%2F6Q1%2F6RK%20w%20-%20-%200%2040&color=white" alt="Lichess puzzle board" width="360" />
 
-It is `Black to move` in puzzle [QywN1](https://lichess.org/training/QywN1), rated `1303`.
-The game is `OroHechoDeArcilla (2112)` vs `Gods_Gambit_00023 (2129)` at `10+5` time control,
-with themes `advantage, fork, short, endgame`. You can [view the full game](https://lichess.org/ylMXQYET),
-and the first solution move is `b4d3`.
+It is `White to move` in puzzle [DV2gO](https://lichess.org/training/DV2gO), rated `1465`.
+The game is `snayperchess (2629)` vs `Protagonist98 (2713)` at `3+0` time control,
+with themes `mateIn2, short, attraction, sacrifice, master, middlegame`. You can [view the full game](https://lichess.org/eM0xqgIP),
+and the first solution move is `g6h6`.
 
 Puzzle requested from [Lichess API](https://lichess.org/api#tag/Puzzles/operation/apiPuzzleNext)
