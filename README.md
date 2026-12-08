@@ -1,10 +1,10 @@
 ♟️ Random Lichess Puzzle
 
-<img src="https://lichess1.org/export/fen.gif?fen=rn2k2r%2F2p1nppp%2Fpp3q2%2F4p3%2FP1B5%2F1Q1RP3%2F3PNPPP%2F4K2R%20w%20Kkq%20-%202%2014&color=white" alt="Lichess puzzle board" width="360" />
+<img src="https://lichess1.org/export/fen.gif?fen=r3k1r1%2Fp4p2%2Fb1p5%2F6P1%2F2qPp3%2F2P1B3%2FPP3RP1%2FR2QK3%20b%20Qq%20-%200%2024&color=black" alt="Lichess puzzle board" width="360" />
 
-It is `White to move` in puzzle [DQ3MG](https://lichess.org/training/DQ3MG), rated `1546`.
-The game is `beltaief_Omar10 (1639)` vs `Chavula (1735)` at `10+0` time control,
-with themes `deflection, middlegame, crushing, long, sacrifice, attackingF2F7`. You can [view the full game](https://lichess.org/IcRHfSSj),
-and the first solution move is `c4f7`.
+It is `Black to move` in puzzle [ByaP1](https://lichess.org/training/ByaP1), rated `1558`.
+The game is `witwal (1838)` vs `and-11 (1686)` at `15+5` time control,
+with themes `exposedKing, middlegame, advantage, skewer, quietMove, long`. You can [view the full game](https://lichess.org/eamDfXZP),
+and the first solution move is `g8h8`.
 
 Puzzle requested from [Lichess API](https://lichess.org/api#tag/Puzzles/operation/apiPuzzleNext)
