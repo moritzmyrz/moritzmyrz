@@ -1,10 +1,10 @@
 ♟️ Random Lichess Puzzle
 
-<img src="https://lichess1.org/export/fen.gif?fen=6k1%2F1r1b1r1p%2F2p1qnpP%2F1pPpBB2%2Fp2P4%2FP3PP2%2F1PQK2R1%2F6R1%20b%20-%20-%200%2030&color=black" alt="Lichess puzzle board" width="360" />
+<img src="https://lichess1.org/export/fen.gif?fen=2kr4%2Fpp1b1p1p%2F5b2%2F1qp5%2F8%2F2PP1N2%2FPP2QPPP%2FR3K2R%20b%20KQ%20-%200%2015&color=black" alt="Lichess puzzle board" width="360" />
 
-It is `Black to move` in puzzle [uYI3I](https://lichess.org/training/uYI3I), rated `1320`.
-The game is `BakedHoneyMuffin (1832)` vs `Ahmad_1970 (1833)` at `10+0` time control,
-with themes `advantage, short, middlegame`. You can [view the full game](https://lichess.org/YfAWA15p),
-and the first solution move is `e6f5`.
+It is `Black to move` in puzzle [YFled](https://lichess.org/training/YFled), rated `1386`.
+The game is `MuhammadJaelani (1761)` vs `Pedroso126 (1759)` at `10+5` time control,
+with themes `short, advantage, pin, middlegame`. You can [view the full game](https://lichess.org/CnQ5OIgX),
+and the first solution move is `d8e8`.
 
 Puzzle requested from [Lichess API](https://lichess.org/api#tag/Puzzles/operation/apiPuzzleNext)
