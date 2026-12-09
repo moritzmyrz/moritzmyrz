@@ -1,10 +1,10 @@
 ♟️ Random Lichess Puzzle
 
-<img src="https://lichess1.org/export/fen.gif?fen=2kr4%2Fpp1b1p1p%2F5b2%2F1qp5%2F8%2F2PP1N2%2FPP2QPPP%2FR3K2R%20b%20KQ%20-%200%2015&color=black" alt="Lichess puzzle board" width="360" />
+<img src="https://lichess1.org/export/fen.gif?fen=5r2%2Fp5nk%2F2B3p1%2F2p5%2F4P3%2F6Kp%2FPP3Q1P%2F8%20b%20-%20-%201%2034&color=black" alt="Lichess puzzle board" width="360" />
 
-It is `Black to move` in puzzle [YFled](https://lichess.org/training/YFled), rated `1386`.
-The game is `MuhammadJaelani (1761)` vs `Pedroso126 (1759)` at `10+5` time control,
-with themes `short, advantage, pin, middlegame`. You can [view the full game](https://lichess.org/CnQ5OIgX),
-and the first solution move is `d8e8`.
+It is `Black to move` in puzzle [geT6b](https://lichess.org/training/geT6b), rated `1390`.
+The game is `Alex_lucky (2559)` vs `obilv (2471)` at `3+2` time control,
+with themes `endgame, master, short, crushing`. You can [view the full game](https://lichess.org/lHkykg1c),
+and the first solution move is `g7h5`.
 
 Puzzle requested from [Lichess API](https://lichess.org/api#tag/Puzzles/operation/apiPuzzleNext)
