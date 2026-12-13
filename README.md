@@ -1,10 +1,10 @@
 ♟️ Random Lichess Puzzle
 
-<img src="https://lichess1.org/export/fen.gif?fen=q4k2%2F5pp1%2F4p1n1%2F6N1%2F8%2F5Q2%2F5PPP%2FrR4K1%20w%20-%20-%204%2041&color=white" alt="Lichess puzzle board" width="360" />
+<img src="https://lichess1.org/export/fen.gif?fen=r1b3k1%2F1p5p%2Fp3n1pB%2F3p4%2F2P3PQ%2F7P%2FPq2r3%2FR4R1K%20w%20-%20-%202%2027&color=white" alt="Lichess puzzle board" width="360" />
 
-It is `White to move` in puzzle [qeqgS](https://lichess.org/training/qeqgS), rated `1525`.
-The game is `Solomon4156 (2131)` vs `Forthebeatyofit (2134)` at `10+0` time control,
-with themes `mateIn1, oneMove, endgame`. You can [view the full game](https://lichess.org/m0HsWLUG),
-and the first solution move is `f3f7`.
+It is `White to move` in puzzle [XkM48](https://lichess.org/training/XkM48), rated `1583`.
+The game is `sarayski (1821)` vs `Mosu1955 (1801)` at `5+3` time control,
+with themes `mateIn2, middlegame, short, sacrifice, kingsideAttack`. You can [view the full game](https://lichess.org/o8NBqNk6),
+and the first solution move is `h4d8`.
 
 Puzzle requested from [Lichess API](https://lichess.org/api#tag/Puzzles/operation/apiPuzzleNext)
