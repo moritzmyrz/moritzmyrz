@@ -1,10 +1,10 @@
 ♟️ Random Lichess Puzzle
 
-<img src="https://lichess1.org/export/fen.gif?fen=5rk1%2Fpp2r1p1%2F3q1pp1%2Fb2P4%2F8%2FP3B2Q%2F1P4PP%2F2RR2K1%20b%20-%20-%200%2025&color=black" alt="Lichess puzzle board" width="360" />
+<img src="https://lichess1.org/export/fen.gif?fen=rnbqkb1r%2Fppp2ppp%2F1n6%2F8%2F2B1P3%2F5N2%2FPP3PPP%2FR1BQ1RK1%20w%20kq%20-%202%2010&color=white" alt="Lichess puzzle board" width="360" />
 
-It is `Black to move` in puzzle [dOah5](https://lichess.org/training/dOah5), rated `1441`.
-The game is `di1983 (1933)` vs `gemravager (1956)` at `10+5` time control,
-with themes `middlegame, short, crushing, sacrifice, pin`. You can [view the full game](https://lichess.org/IiWbt3xR),
-and the first solution move is `e7e3`.
+It is `White to move` in puzzle [mQQpa](https://lichess.org/training/mQQpa), rated `1339`.
+The game is `Spha6pawn (1748)` vs `AlekseyToropov (1777)` at `5+3` time control,
+with themes `deflection, short, crushing, opening, attackingF2F7`. You can [view the full game](https://lichess.org/gd1RPhUM),
+and the first solution move is `c4f7`.
 
 Puzzle requested from [Lichess API](https://lichess.org/api#tag/Puzzles/operation/apiPuzzleNext)
