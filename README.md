@@ -1,10 +1,10 @@
 ♟️ Random Lichess Puzzle
 
-<img src="https://lichess1.org/export/fen.gif?fen=8%2F3R3p%2F8%2F8%2F1pk5%2F2p4P%2FP2r2P1%2F1K6%20w%20-%20-%205%2044&color=white" alt="Lichess puzzle board" width="360" />
+<img src="https://lichess1.org/export/fen.gif?fen=rnb2bnr%2Fppp2Bpp%2F7k%2F8%2F4P3%2F3P2Q1%2FPqP1K1PP%2FRN4NR%20w%20-%20-%200%2012&color=white" alt="Lichess puzzle board" width="360" />
 
-It is `White to move` in puzzle [Tekvy](https://lichess.org/training/Tekvy), rated `1357`.
-The game is `kijek (2272)` vs `migz2209 (2219)` at `20+0` time control,
-with themes `endgame, rookEndgame, crushing, long`. You can [view the full game](https://lichess.org/vnfdNqno),
-and the first solution move is `d7d2`.
+It is `White to move` in puzzle [d4Bgq](https://lichess.org/training/d4Bgq), rated `1360`.
+The game is `maxilus1492 (1676)` vs `midyeoglan (1655)` at `10+0` time control,
+with themes `mateIn1, oneMove, opening`. You can [view the full game](https://lichess.org/ViwdFzeU),
+and the first solution move is `g3h4`.
 
 Puzzle requested from [Lichess API](https://lichess.org/api#tag/Puzzles/operation/apiPuzzleNext)
