@@ -1,10 +1,10 @@
 ♟️ Random Lichess Puzzle
 
-<img src="https://lichess1.org/export/fen.gif?fen=3r1rk1%2Fpp4p1%2F1q2p1Pp%2F2bpP3%2FP1p2B2%2F2P1P3%2F1P3QB1%2F2KR3R%20b%20-%20-%201%2021&color=black" alt="Lichess puzzle board" width="360" />
+<img src="https://lichess1.org/export/fen.gif?fen=1r4k1%2F4ppbp%2F1n1p4%2FqN1P3p%2FP3P3%2F5PP1%2F1r1B4%2FR1QR3K%20b%20-%20-%204%2027&color=black" alt="Lichess puzzle board" width="360" />
 
-It is `Black to move` in puzzle [TMnan](https://lichess.org/training/TMnan), rated `1471`.
-The game is `HypperModernist (1782)` vs `jcfg1966 (1882)` at `10+5` time control,
-with themes `middlegame`. You can [view the full game](https://lichess.org/twqiSFgT),
-and the first solution move is `f8f4`.
+It is `Black to move` in puzzle [mU5it](https://lichess.org/training/mU5it), rated `1358`.
+The game is `sin28 (1970)` vs `Thirsty0815 (2024)` at `2+1` time control,
+with themes `long, advantage, middlegame`. You can [view the full game](https://lichess.org/zWIUspZ9),
+and the first solution move is `b2d2`.
 
 Puzzle requested from [Lichess API](https://lichess.org/api#tag/Puzzles/operation/apiPuzzleNext)
