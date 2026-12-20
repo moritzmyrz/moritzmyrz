@@ -1,10 +1,10 @@
 ♟️ Random Lichess Puzzle
 
-<img src="https://lichess1.org/export/fen.gif?fen=r5k1%2F1p2qpbp%2F1rp3p1%2Fp1n5%2FP3p3%2F2P1PNB1%2F1PQ2PPP%2FR2R2K1%20w%20-%20-%200%2021&color=white" alt="Lichess puzzle board" width="360" />
+<img src="https://lichess1.org/export/fen.gif?fen=r3k2r%2Fpbb2ppp%2Fp3p3%2F2P1N2q%2F3P1P2%2F1P4NP%2FP5P1%2FR1BQ1R1K%20b%20kq%20-%200%2019&color=black" alt="Lichess puzzle board" width="360" />
 
-It is `White to move` in puzzle [o1D33](https://lichess.org/training/o1D33), rated `1408`.
-The game is `Cafechess (2502)` vs `Podrebo (2625)` at `3+0` time control,
-with themes `short, advantage, interference, master, middlegame`. You can [view the full game](https://lichess.org/7u2huBq2),
-and the first solution move is `g3d6`.
+It is `Black to move` in puzzle [Kc3qg](https://lichess.org/training/Kc3qg), rated `1532`.
+The game is `VL1000 (1876)` vs `Arasay (1874)` at `3+0` time control,
+with themes `mateIn2, middlegame, short, kingsideAttack, pin`. You can [view the full game](https://lichess.org/jhQeQL1h),
+and the first solution move is `h5h3`.
 
 Puzzle requested from [Lichess API](https://lichess.org/api#tag/Puzzles/operation/apiPuzzleNext)
