@@ -1,10 +1,10 @@
 ♟️ Random Lichess Puzzle
 
-<img src="https://lichess1.org/export/fen.gif?fen=2rq1rk1%2F1b2bpp1%2Fpp2pn1p%2F2n5%2F4N3%2F1P1BPN2%2FPBQ2PPP%2F3R1RK1%20w%20-%20-%200%2015&color=white" alt="Lichess puzzle board" width="360" />
+<img src="https://lichess1.org/export/fen.gif?fen=3r2k1%2F1p3ppp%2F1q6%2FP7%2FP7%2FQ1P4P%2F3r1pP1%2F1R3R1K%20b%20-%20-%201%2025&color=black" alt="Lichess puzzle board" width="360" />
 
-It is `White to move` in puzzle [77wlW](https://lichess.org/training/77wlW), rated `1511`.
-The game is `ggufdhcvjjv (2075)` vs `si-liesure (2146)` at `3+0` time control,
-with themes `clearance, middlegame, crushing, long, kingsideAttack, discoveredAttack`. You can [view the full game](https://lichess.org/XHBeZcvw),
-and the first solution move is `e4f6`.
+It is `Black to move` in puzzle [Htdd9](https://lichess.org/training/Htdd9), rated `1424`.
+The game is `rezaghafuri (2036)` vs `YESUWATONGAREN (2012)` at `10+0` time control,
+with themes `sacrifice, long, crushing, endgame`. You can [view the full game](https://lichess.org/UdTyicvn),
+and the first solution move is `b6b1`.
 
 Puzzle requested from [Lichess API](https://lichess.org/api#tag/Puzzles/operation/apiPuzzleNext)
