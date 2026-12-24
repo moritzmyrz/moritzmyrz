@@ -1,10 +1,10 @@
 ♟️ Random Lichess Puzzle
 
-<img src="https://lichess1.org/export/fen.gif?fen=4k3%2F6p1%2Fp2Q1p2%2F1p1p1P2%2F2qPp3%2FP1B5%2F1P1K1P2%2F5r2%20w%20-%20-%203%2039&color=white" alt="Lichess puzzle board" width="360" />
+<img src="https://lichess1.org/export/fen.gif?fen=1k1r4%2Fppq2p2%2FB1p3n1%2F6Np%2F1R2p1bP%2FP1P1P3%2F5PP1%2F1Q4K1%20b%20-%20-%203%2024&color=black" alt="Lichess puzzle board" width="360" />
 
-It is `White to move` in puzzle [5akZ6](https://lichess.org/training/5akZ6), rated `1471`.
-The game is `Bethrezen (2007)` vs `Darko94_Dinic (1991)` at `3+0` time control,
-with themes `exposedKing, endgame, crushing, long`. You can [view the full game](https://lichess.org/rQx1AWDb),
-and the first solution move is `d6e6`.
+It is `Black to move` in puzzle [Qu8ou](https://lichess.org/training/Qu8ou), rated `1354`.
+The game is `M0ebius (1863)` vs `W34V32 (1846)` at `10+0` time control,
+with themes `veryLong, middlegame, advantage, fork`. You can [view the full game](https://lichess.org/QMqgWkmn),
+and the first solution move is `d8d1`.
 
 Puzzle requested from [Lichess API](https://lichess.org/api#tag/Puzzles/operation/apiPuzzleNext)
