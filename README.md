@@ -1,10 +1,10 @@
 ♟️ Random Lichess Puzzle
 
-<img src="https://lichess1.org/export/fen.gif?fen=3r3r%2Fkpp2pp1%2Fp1q4n%2F4Pn1p%2F4NP2%2F1BP4P%2FPP2Q1P1%2FR4R1K%20b%20-%20-%203%2022&color=black" alt="Lichess puzzle board" width="360" />
+<img src="https://lichess1.org/export/fen.gif?fen=r1b1qrk1%2Fpppn1p2%2F7p%2F3nPN2%2F2p2P2%2F2P5%2FP1P3PP%2FR2Q1RK1%20w%20-%20-%200%2014&color=white" alt="Lichess puzzle board" width="360" />
 
-It is `Black to move` in puzzle [GVJj7](https://lichess.org/training/GVJj7), rated `1407`.
-The game is `fake_7 (1780)` vs `Mamochka_11 (1773)` at `3+0` time control,
-with themes `middlegame, advantage, attraction, fork, long, sacrifice`. You can [view the full game](https://lichess.org/wUGPMlZw),
-and the first solution move is `c6e4`.
+It is `White to move` in puzzle [V8qcU](https://lichess.org/training/V8qcU), rated `1533`.
+The game is `Pedrotenis (1745)` vs `jonascmunhoz (1757)` at `3+0` time control,
+with themes `mateIn2, middlegame, short, kingsideAttack`. You can [view the full game](https://lichess.org/Be8cRDyt),
+and the first solution move is `d1g4`.
 
 Puzzle requested from [Lichess API](https://lichess.org/api#tag/Puzzles/operation/apiPuzzleNext)
