@@ -1,10 +1,10 @@
 ♟️ Random Lichess Puzzle
 
-<img src="https://lichess1.org/export/fen.gif?fen=Q5kr%2F4n1p1%2F2nNp1q1%2F4P2p%2F3p4%2F3P4%2FPr1B2BP%2F5RKR%20b%20-%20-%201%2027&color=black" alt="Lichess puzzle board" width="360" />
+<img src="https://lichess1.org/export/fen.gif?fen=5k2%2F2NQ1p1p%2F1p1P2p1%2Fp5q1%2FP3b3%2F1P5P%2F6P1%2F6K1%20w%20-%20-%203%2042&color=white" alt="Lichess puzzle board" width="360" />
 
-It is `Black to move` in puzzle [Q7TVt](https://lichess.org/training/Q7TVt), rated `1351`.
-The game is `brianrugg (2136)` vs `Zark2025 (2087)` at `2+1` time control,
-with themes `long, advantage, defensiveMove, middlegame`. You can [view the full game](https://lichess.org/sFhdufte),
-and the first solution move is `g8h7`.
+It is `White to move` in puzzle [KgHuA](https://lichess.org/training/KgHuA), rated `1484`.
+The game is `super-kryak (1835)` vs `Speedy806blade (1801)` at `15+10` time control,
+with themes `endgame, short, crushing, fork`. You can [view the full game](https://lichess.org/6Wx1CrG3),
+and the first solution move is `d7e8`.
 
 Puzzle requested from [Lichess API](https://lichess.org/api#tag/Puzzles/operation/apiPuzzleNext)
