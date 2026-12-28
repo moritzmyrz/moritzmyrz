@@ -1,10 +1,10 @@
 ♟️ Random Lichess Puzzle
 
-<img src="https://lichess1.org/export/fen.gif?fen=r1b2rk1%2Fp1pp1ppp%2F2pb4%2F2q5%2F4RPP1%2F2N5%2FPPPB3P%2FR2Q3K%20w%20-%20-%201%2017&color=white" alt="Lichess puzzle board" width="360" />
+<img src="https://lichess1.org/export/fen.gif?fen=1k5r%2Fpr2qppp%2F1bQNp3%2F8%2F6n1%2F8%2F6PP%2F1RR4K%20w%20-%20-%202%2029&color=white" alt="Lichess puzzle board" width="360" />
 
-It is `White to move` in puzzle [OsB8P](https://lichess.org/training/OsB8P), rated `1614`.
-The game is `SimaStark (2113)` vs `themanp15 (2122)` at `3+0` time control,
-with themes `middlegame, trappedPiece, long, advantage`. You can [view the full game](https://lichess.org/OInkgU9a),
-and the first solution move is `d2e3`.
+It is `White to move` in puzzle [VRW2o](https://lichess.org/training/VRW2o), rated `1321`.
+The game is `MegasAlexandro (2021)` vs `Ninja_650 (2065)` at `3+0` time control,
+with themes `mateIn2, middlegame, short, queensideAttack, sacrifice`. You can [view the full game](https://lichess.org/WfdXcz4W),
+and the first solution move is `c6c8`.
 
 Puzzle requested from [Lichess API](https://lichess.org/api#tag/Puzzles/operation/apiPuzzleNext)
