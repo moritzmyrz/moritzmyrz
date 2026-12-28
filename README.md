@@ -1,10 +1,10 @@
 ♟️ Random Lichess Puzzle
 
-<img src="https://lichess1.org/export/fen.gif?fen=1k5r%2Fpr2qppp%2F1bQNp3%2F8%2F6n1%2F8%2F6PP%2F1RR4K%20w%20-%20-%202%2029&color=white" alt="Lichess puzzle board" width="360" />
+<img src="https://lichess1.org/export/fen.gif?fen=Q5kr%2F4n1p1%2F2nNp1q1%2F4P2p%2F3p4%2F3P4%2FPr1B2BP%2F5RKR%20b%20-%20-%201%2027&color=black" alt="Lichess puzzle board" width="360" />
 
-It is `White to move` in puzzle [VRW2o](https://lichess.org/training/VRW2o), rated `1321`.
-The game is `MegasAlexandro (2021)` vs `Ninja_650 (2065)` at `3+0` time control,
-with themes `mateIn2, middlegame, short, queensideAttack, sacrifice`. You can [view the full game](https://lichess.org/WfdXcz4W),
-and the first solution move is `c6c8`.
+It is `Black to move` in puzzle [Q7TVt](https://lichess.org/training/Q7TVt), rated `1351`.
+The game is `brianrugg (2136)` vs `Zark2025 (2087)` at `2+1` time control,
+with themes `long, advantage, defensiveMove, middlegame`. You can [view the full game](https://lichess.org/sFhdufte),
+and the first solution move is `g8h7`.
 
 Puzzle requested from [Lichess API](https://lichess.org/api#tag/Puzzles/operation/apiPuzzleNext)
