@@ -1,10 +1,10 @@
 ♟️ Random Lichess Puzzle
 
-<img src="https://lichess1.org/export/fen.gif?fen=8%2F8%2F1K6%2Fp1p5%2FP7%2F1Pk5%2F8%2F8%20w%20-%20-%201%2046&color=white" alt="Lichess puzzle board" width="360" />
+<img src="https://lichess1.org/export/fen.gif?fen=r7%2Fpp2Qpk1%2F2p1p1p1%2F8%2F2P5%2F2P5%2FPPq5%2FK2R4%20w%20-%20-%206%2028&color=white" alt="Lichess puzzle board" width="360" />
 
-It is `White to move` in puzzle [Gn2Xj](https://lichess.org/training/Gn2Xj), rated `1431`.
-The game is `n08h (2096)` vs `MicrowaveV (2083)` at `10+0` time control,
-with themes `crushing, pawnEndgame, short, endgame`. You can [view the full game](https://lichess.org/Ip2l9ZuS),
-and the first solution move is `b6c5`.
+It is `White to move` in puzzle [BTFIr](https://lichess.org/training/BTFIr), rated `1602`.
+The game is `rubezahl_bischof (1834)` vs `dnradia1 (1792)` at `10+5` time control,
+with themes `crushing, short, endgame`. You can [view the full game](https://lichess.org/iE8UHofV),
+and the first solution move is `d1f1`.
 
 Puzzle requested from [Lichess API](https://lichess.org/api#tag/Puzzles/operation/apiPuzzleNext)
