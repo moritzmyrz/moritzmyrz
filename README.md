@@ -1,10 +1,10 @@
 ♟️ Random Lichess Puzzle
 
-<img src="https://lichess1.org/export/fen.gif?fen=1k1r1br1%2F3q1p2%2FQppp1p2%2F3Bpn1p%2FP7%2F3P3P%2F1PP4K%2FR4R2%20w%20-%20-%200%2024&color=white" alt="Lichess puzzle board" width="360" />
+<img src="https://lichess1.org/export/fen.gif?fen=8%2F8%2Fr7%2FP1pP4%2F5kPK%2F2b2B2%2FR3P3%2F8%20b%20-%20-%200%2042&color=black" alt="Lichess puzzle board" width="360" />
 
-It is `White to move` in puzzle [mYEKP](https://lichess.org/training/mYEKP), rated `1386`.
-The game is `FGAM7 (1684)` vs `Michafrankschach (1726)` at `10+0` time control,
-with themes `deflection, middlegame, short, queensideAttack, crushing`. You can [view the full game](https://lichess.org/78b2F5p5),
-and the first solution move is `a6b6`.
+It is `Black to move` in puzzle [Csli2](https://lichess.org/training/Csli2), rated `1449`.
+The game is `IamZex (1917)` vs `carlosibarra (2369)` at `3+0` time control,
+with themes `mateIn1, oneMove, endgame`. You can [view the full game](https://lichess.org/HsHRk1a5),
+and the first solution move is `a6h6`.
 
 Puzzle requested from [Lichess API](https://lichess.org/api#tag/Puzzles/operation/apiPuzzleNext)
